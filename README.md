@@ -251,7 +251,7 @@ Este proyecto representa la adaptación de un juego clásico de consola aplicand
 
 ```text
 Yo Angel Abraham Lugo Saenz declaro que utilice IA,
-para realizar mi README.
+para realizar mi README y en la implementacion de colores en la terminal del juego de la viborita.
 ```
 
 **Nota:** Este README fue elaborado con apoyo de una IA a partir de la información proporcionada por Angel Abraham Lugo Saenz.
